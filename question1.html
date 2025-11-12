@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Change Paragraph Content</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        margin: 40px;
+      }
+      button {
+        padding: 8px 16px;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <h2>Question 1: Change Text Content</h2>
+
+    <div id="myElement">
+      <p id="textPara">Welcome to my website!</p>
+    </div>
+
+    <button onclick="changeText()">Change Text</button>
+
+    <script>
+      function changeText() {
+        const paragraph = document.getElementById("textPara");
+        paragraph.textContent = "Hello there!";
+      }
+    </script>
+  </body>
+</html>
